@@ -1,0 +1,21 @@
+DROP DATABASE
+CREATE DATABASE
+You are now connected to database "normalisationsql" as user "armando".
+CREATE TABLE
+INSERT 0 6
+CREATE TABLE
+INSERT 0 10
+ employee_id | mentor_name |  location  | department 
+-------------+-------------+------------+------------
+           1 | Rose        | Manchester | Software
+           2 | Eli         | Manchester | Software
+           2 | Eli         | Manchester |  Data
+           3 | Haz         | Manchester | Cloud
+           3 | Haz         | Manchester |  Data
+           4 | Jim         | Leeds      | Software
+           5 | John        | Manchester | CLoud
+           6 | Edd         | Leeds      | Data
+           6 | Edd         | Leeds      |  Software
+           6 | Edd         | Leeds      |  CLoud
+(10 rows)
+

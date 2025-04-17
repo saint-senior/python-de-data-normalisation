@@ -25,6 +25,17 @@ VALUES
     (10088, 'Simon', 'Java, Javascript', 20);
 
 
-SELECT * FROM students;
+--SELECT student_id, student_name, UNNEST(STRING_TO_ARRAY(courses, ',')) AS course, AGE FROM students;
 
--- CREATE NEW TABLES HERE:
+CREATE TABLE students_1NF
+( 
+    student_id INT,
+    student_name VARCHAR,
+    course VARCHAR,
+    age INT
+);
+
+ INSERT INTO students_1NF 
+ SELECT student_id, student_name, UNNEST(STRING_TO_ARRAY(courses, ',')) AS course, AGE FROM students;
+
+ SELECT * FROM students_1NF

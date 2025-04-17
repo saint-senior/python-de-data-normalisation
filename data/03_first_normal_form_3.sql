@@ -28,4 +28,22 @@ VALUES
 
 SELECT * FROM food_orders;
 
--- CREATE NEW TABLES HERE:
+
+SELECT customer_name, food_order, restaurant, UNNEST(STRING_TO_ARRAY( preference, ',')) AS preference FROM food_orders
+
+
+
+CREATE TABLE food_orders_1NF
+
+( 
+    customer_name VARCHAR,
+    food_order VARCHAR,
+    restaurant VARCHAR,
+    preference VARCHAR
+);
+
+INSERT INTO food_orders_1NF 
+
+--SELECT customer_name, food_order, restaurant, UNNEST(STRING_TO_ARRAY( preference, ',')) AS preference FROM food_orders;
+
+--qSELECT * FROM food_orders_1NF
